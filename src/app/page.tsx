@@ -62,7 +62,7 @@ export default function LandingPage() {
           handle: "@johndoe",
           testimonial: "Exceptional vision in software.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=jboev4",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=jboev4&_wi=1",
           imageAlt: "luxury tech app background",
         },
         {
@@ -70,7 +70,7 @@ export default function LandingPage() {
           handle: "@janesmith",
           testimonial: "Innovative solutions that set the bar.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=t9xnw2",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=t9xnw2&_wi=1",
           imageAlt: "luxury tech app background",
         },
         {
@@ -78,7 +78,7 @@ export default function LandingPage() {
           handle: "@mikeross",
           testimonial: "Reliable and high quality.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=29rio6",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=29rio6&_wi=1",
           imageAlt: "luxury tech app background",
         },
         {
@@ -86,7 +86,7 @@ export default function LandingPage() {
           handle: "@sarahlee",
           testimonial: "The best development partner.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ji4uo3",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ji4uo3&_wi=1",
           imageAlt: "luxury tech app background",
         },
         {
@@ -94,11 +94,11 @@ export default function LandingPage() {
           handle: "@alexking",
           testimonial: "Transformed our digital presence.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=i7p1sf",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=i7p1sf&_wi=1",
           imageAlt: "luxury tech app background",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=jboev4"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=jboev4&_wi=2"
       imageAlt="luxury tech app background"
       mediaAnimation="slide-up"
       avatars={[
@@ -169,7 +169,7 @@ export default function LandingPage() {
           description: "Always looking for the next innovation.",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=t9xnw2"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=t9xnw2&_wi=2"
       mediaAnimation="blur-reveal"
       imageAlt="professional mobile app design"
     />
@@ -183,19 +183,19 @@ export default function LandingPage() {
         {
           title: "UX Design",
           description: "Crafting intuitive flows for every user.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=29rio6",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=29rio6&_wi=2",
           imageAlt: "gold app feature icons",
         },
         {
           title: "High Performance",
           description: "Apps that feel snappy and responsive.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ji4uo3",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ji4uo3&_wi=2",
           imageAlt: "modern app interface layout",
         },
         {
           title: "Future Integration",
           description: "Ready for future tech trends.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=i7p1sf",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=i7p1sf&_wi=2",
           imageAlt: "app performance development",
         },
       ]}
@@ -269,7 +269,7 @@ export default function LandingPage() {
           quote: "Luxora creates stunning visual experiences.",
           tag: "Design",
           avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=3r6flj",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=jboev4",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=jboev4&_wi=3",
           imageAlt: "tech executive portrait studio",
         },
         {
@@ -280,7 +280,7 @@ export default function LandingPage() {
           quote: "Professional development that excels.",
           tag: "Tech",
           avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=a6782s",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=t9xnw2",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=t9xnw2&_wi=3",
           imageAlt: "tech executive portrait studio",
         },
         {
@@ -291,7 +291,7 @@ export default function LandingPage() {
           quote: "Incredible communication and craft.",
           tag: "Strategy",
           avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=rsiynh",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=29rio6",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=29rio6&_wi=3",
           imageAlt: "tech executive portrait studio",
         },
         {
@@ -302,7 +302,7 @@ export default function LandingPage() {
           quote: "They truly understand modern mobile.",
           tag: "UX",
           avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=kkugck",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ji4uo3",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ji4uo3&_wi=3",
           imageAlt: "tech executive portrait studio",
         },
         {
@@ -313,7 +313,7 @@ export default function LandingPage() {
           quote: "The engineering depth is impressive.",
           tag: "Development",
           avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=e6etx9",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=i7p1sf",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=i7p1sf&_wi=3",
           imageAlt: "tech executive portrait studio",
         },
       ]}
